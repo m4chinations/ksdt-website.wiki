@@ -11,7 +11,7 @@ The way you will format the blog post is using something called Markdown.
 
 Here is an example of what a blog post looks like for the writer: https://raw.githubusercontent.com/tennysonholloway/ksdt-website/gh-pages/_posts/2015-08-28-qa-session-with-shift-k3y.markdown
 
-And here is the outcome: http://ksdt.ucsd.edu/music/splashhouse/shiftk3y/house/edm/simplysu/kendrickllamar/qna/sandiego/dj/interview/rnb/dimmak/ultramusic/jamesfauntleroy/zedzeppelin/soul/bangbang/london/uk/borndirty/paulrodgers/steveaoki/deorro/columbiauk/mj/chaka/khan/2015/08/19/qa-session-with-shift-k3y.html
+And here is the outcome: http://ksdt.ucsd.edu/2015/08/19/qa-session-with-shift-k3y.html
 
 You can see the markdown changes in real-time by writing using something like this: http://markdownlivepreview.com/
 
